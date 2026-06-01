@@ -354,15 +354,16 @@ class GitTool:
             is_clean = not status_text.strip()
 
             # 解析状态
+            # porcelain v1 格式: "XY filename"（XY 是两个状态字符，中间空格）
+            # 关键：不能 strip() 开头，因为 " M" 的第一个字符是空格
             staged, unstaged, untracked = [], [], []
             for line in status_text.split("\n"):
-                line = line.strip()
                 if not line:
                     continue
-                if len(line) >= 3:
+                if len(line) >= 4:
                     status_code = line[:2]
-                    file_path = line[3:].strip()
-                    if status_code[0] in "MRC" and status_code[1] not in " ?":
+                    file_path = line[3:].rstrip()
+                    if status_code[0] not in " ?!" and status_code[1] not in "?!" :
                         staged.append((status_code, file_path))
                     elif status_code[1] in "MD":
                         unstaged.append((status_code, file_path))

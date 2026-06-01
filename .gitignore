@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *.pyo
+*.cpython-*.pyc
 *.pyd
 *.so
 *.egg
