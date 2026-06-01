@@ -1,0 +1,35 @@
+{
+  "name": "Upcoding",
+  "version": "0.1.0",
+  "project_root": "D:\\upc\\upcoding_20260531",
+  "log_dir": "./logs",
+  "debug": false,
+  "llm": {
+    "backend": "openai_compatible",
+    "base_url": "https://open.bigmodel.cn/api/paas/v4",
+    "model": "glm-4-flash",
+    "api_key": "40499afd9ea44eeeb948a7d03dd7dc1e.Fkipe8T8GaWXce0I",
+    "api_version": "",
+    "temperature": 0.2,
+    "max_tokens": 4096,
+    "stream": true,
+    "timeout": 120
+  },
+  "security": {
+    "strict_mode": true,
+    "allowed_roots": ["D:\\upc"],
+    "blocked_commands": [],
+    "code_timeout": 60,
+    "max_file_size_mb": 50
+  },
+  "tools": {
+    "python_executable": "python",
+    "pip_index_url": null,
+    "pip_trusted_host": null
+  },
+  "memory": {
+    "memory_dir": "./memory_store",
+    "max_context_turns": 50,
+    "persist_history": true
+  }
+}

@@ -1,0 +1,18 @@
+# Upcoding Agent 依赖列表
+# 所有依赖均为标准库或内网可获取包
+# 安装方式: pip install -r requirements.txt --no-cache-dir
+
+# 核心依赖（通常已随 Python 安装）
+# 以下为标准库，无需安装:
+# argparse, ast, json, os, pathlib, platform, re, subprocess, sys, tempfile, threading, time, typing, urllib
+
+# 可选增强依赖（如果内网源有的话）
+# 用于更好的代码高亮和交互体验:
+# colorama>=0.4.6        # Windows 终端颜色支持
+# pyreadline3>=3.4.1     # Windows 下 input() 历史记录支持
+
+# 如果使用 HTTP API 调用外部 LLM 服务:
+# requests>=2.31.0       # HTTP 请求（urllib 可替代）
+
+# 如果使用 SSE 流式输出:
+# httpx[sse]>=0.27.0     # 异步 HTTP + SSE 支持

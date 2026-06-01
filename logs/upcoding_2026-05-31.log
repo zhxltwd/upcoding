@@ -1,0 +1,701 @@
+[2026-05-31 14:53:30] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 14:53:30] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 14:53:30] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 14:53:30] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 14:53:30] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 14:58:52] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 14:58:52] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 14:58:52] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 14:58:52] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 14:58:52] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 14:59:00] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 14:59:00] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 14:59:00] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 14:59:00] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 14:59:00] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:12:07] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:12:07] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:12:07] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:12:07] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:12:07] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:12:29] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:12:29] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:12:29] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:12:29] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:12:29] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:12:29] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:12:29] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:12:29] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:12:29] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:12:29] [INFO] [Upcoding] 用户输入: 你好...
+[2026-05-31 15:12:29] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:12:29] [INFO] [Upcoding] 🤖 LLM 请求: model=glm-4-flash, prompt_length=2936
+[2026-05-31 15:13:49] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:13:49] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:13:49] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:13:49] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:13:49] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:13:49] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:13:49] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:13:49] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:13:49] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:13:49] [INFO] [Upcoding] 用户输入: 你好，请简单介绍一下自己...
+[2026-05-31 15:13:49] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:13:49] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=2984
+[2026-05-31 15:13:52] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=76, duration=3204ms
+[2026-05-31 15:14:03] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:14:03] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:14:03] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:14:03] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:14:03] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:14:03] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:14:03] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:14:03] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:14:03] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:14:03] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'README.md'}
+[2026-05-31 15:14:03] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': '# Upcoding Agent - 本地 AI 编程助手\n\n## 📋 项目简介\n\nUpcoding 是一款专为**公司内网环境**设计的本地 AI 编程助手，具备完整的文件操作、代码执行、依赖管理和 LLM 交互能力。\n\n## ✨ 核心功能\n\n| 功能 | 说明 |\n|------|------|\n| 📁 文件操作 ...
+[2026-05-31 15:14:31] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:14:31] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:14:31] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:14:31] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:14:31] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:14:31] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:14:31] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:14:31] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:14:31] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:14:31] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'README.md', 'limit': 10}
+[2026-05-31 15:14:31] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': '# Upcoding Agent - 本地 AI 编程助手\n\n## 📋 项目简介\n\nUpcoding 是一款专为**公司内网环境**设计的本地 AI 编程助手，具备完整的文件操作、代码执行、依赖管理和 LLM 交互能力。\n\n## ✨ 核心功能\n\n| 功能 | 说明 |\n|------|------|\n', 'encod...
+[2026-05-31 15:15:22] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:15:22] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:15:22] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:15:22] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:15:22] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:15:22] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:15:22] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:15:22] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:15:22] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:15:23] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'README.md', 'limit': 10}
+[2026-05-31 15:15:23] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': '# Upcoding Agent - 本地 AI 编程助手\n\n## 📋 项目简介\n\nUpcoding 是一款专为**公司内网环境**设计的本地 AI 编程助手，具备完整的文件操作、代码执行、依赖管理和 LLM 交互能力。\n\n## ✨ 核心功能\n\n| 功能 | 说明 |\n|------|------|\n', 'encod...
+[2026-05-31 15:15:34] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:15:34] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:15:34] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:15:34] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:15:34] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:15:34] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:15:34] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:15:34] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:15:34] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:15:35] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'README.md', 'limit': 10}
+[2026-05-31 15:15:35] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': '# Upcoding Agent - 本地 AI 编程助手\n\n## 📋 项目简介\n\nUpcoding 是一款专为**公司内网环境**设计的本地 AI 编程助手，具备完整的文件操作、代码执行、依赖管理和 LLM 交互能力。\n\n## ✨ 核心功能\n\n| 功能 | 说明 |\n|------|------|\n', 'encod...
+[2026-05-31 15:15:41] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:15:41] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:15:41] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:15:41] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:15:41] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:15:41] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:15:41] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:15:41] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:15:41] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:15:41] [INFO] [Upcoding] 用户输入: 1+1等于几...
+[2026-05-31 15:15:41] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:15:41] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=3066
+[2026-05-31 15:15:43] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=40, duration=1950ms
+[2026-05-31 15:16:47] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:16:47] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:16:47] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:16:47] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:16:47] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:16:47] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:16:47] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:16:47] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:16:47] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:17:56] [INFO] [Upcoding] 用户输入: 帮我在D:\pythonProject1路径下创建文件UpcodingTest.py并在里面写一个快排算法...
+[2026-05-31 15:17:56] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:17:56] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=3159
+[2026-05-31 15:18:12] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=624, duration=15563ms
+[2026-05-31 15:22:21] [INFO] [Upcoding] 用户输入: 请你阅读D:\pythonProject1\ccpro_20260517\requiments的内容，告诉我里面写了什么...
+[2026-05-31 15:22:21] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:22:21] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=3843
+[2026-05-31 15:22:26] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=154, duration=5005ms
+[2026-05-31 15:24:27] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1路径下创建一个文件，文件名是Testwrite.txt...
+[2026-05-31 15:24:27] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:24:27] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=4044
+[2026-05-31 15:24:32] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=161, duration=4925ms
+[2026-05-31 15:25:31] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:25:31] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:25:31] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:25:31] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:25:31] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:25:31] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:25:31] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:25:31] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:25:31] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:26:35] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1\TestFile路径下写一个冒泡排序的Py文件...
+[2026-05-31 15:26:35] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:26:35] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=4249
+[2026-05-31 15:26:58] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=926, duration=22993ms
+[2026-05-31 15:29:20] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 15:29:20] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 15:29:20] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 15:29:20] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1\\upcoding']
+[2026-05-31 15:29:20] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 15:29:20] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 15:29:20] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 15:29:20] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 15:29:20] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 15:29:29] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1\TestFile路径下写一个冒泡排序的Py文件...
+[2026-05-31 15:29:29] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:29:29] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=5219
+[2026-05-31 15:29:51] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=954, duration=21759ms
+[2026-05-31 15:31:38] [INFO] [Upcoding] 用户输入: 告诉我D:\pythonProject1\zutils.py文件内容是什么...
+[2026-05-31 15:31:38] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 15:31:38] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=6210
+[2026-05-31 15:31:41] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=56, duration=2683ms
+[2026-05-31 16:40:02] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 16:40:02] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 16:40:02] [INFO] [Upcoding]   - 项目根目录: .
+[2026-05-31 16:40:02] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 16:40:02] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 16:56:04] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 16:56:04] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 16:56:04] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 16:56:04] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 16:56:04] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 16:56:04] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 16:56:04] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 16:56:04] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 16:56:04] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 16:56:24] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1\TestFile路径下写一个冒泡排序的Py文件...
+[2026-05-31 16:56:24] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 16:56:24] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=6310
+[2026-05-31 16:56:47] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=954, duration=22586ms
+[2026-05-31 17:05:37] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 17:05:37] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 17:05:37] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 17:05:37] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 17:05:37] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 17:05:37] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 17:05:37] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 17:05:37] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 17:05:37] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 17:05:45] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1\TestFile路径下写一个冒泡排序的Py文件...
+[2026-05-31 17:05:45] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 17:05:45] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=7306
+[2026-05-31 17:06:06] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=954, duration=20709ms
+[2026-05-31 17:58:47] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 17:58:47] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 17:58:47] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 17:58:47] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 17:58:47] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 17:58:47] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 17:58:47] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 17:58:47] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 17:58:47] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 17:58:47] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\test_agent_bubble.py', 'content': 'def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n    return arr\n\nprint(bubble_sort([5,3,8,1,2]))\n'}
+[2026-05-31 17:58:47] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\test_agent_bubble.py', 'bytes_written': 230, 'error': None}...
+[2026-05-31 17:58:47] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\test_agent_bubble.py'}
+[2026-05-31 17:58:47] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = ...
+[2026-05-31 18:03:44] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 18:03:44] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 18:03:44] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 18:03:44] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 18:03:44] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 18:03:44] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 18:03:44] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 18:03:44] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 18:03:44] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: read_file
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: list_directory
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: create_directory
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:03:44] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\verify_test.py', 'content': "# Verification test file\ndef hello():\n    return 'Hello, World!'\n"}
+[2026-05-31 18:03:44] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\verify_test.py', 'bytes_written': 65, 'error': None}...
+[2026-05-31 18:03:44] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\verify_test.py'}
+[2026-05-31 18:03:44] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': "# Verification test file\ndef hello():\n    return 'Hello, World!'\n", 'encoding': 'utf-8', 'lines': 4, 'total_size': 68, 'line_range': (1, 4), 'error': None}...
+[2026-05-31 18:03:44] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:05:01] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 18:05:01] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 18:05:01] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 18:05:01] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 18:05:01] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 18:05:01] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 18:05:01] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 18:05:01] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 18:05:01] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: read_file
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: list_directory
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: create_directory
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:05:01] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\verify_test.py', 'content': "# Verification test file\ndef hello():\n    return 'Hello, World!'\n"}
+[2026-05-31 18:05:01] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\verify_test.py', 'bytes_written': 65, 'error': None}...
+[2026-05-31 18:05:01] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\verify_test.py'}
+[2026-05-31 18:05:01] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': "# Verification test file\ndef hello():\n    return 'Hello, World!'\n", 'encoding': 'utf-8', 'lines': 4, 'total_size': 68, 'line_range': (1, 4), 'error': None}...
+[2026-05-31 18:05:01] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 18:05:34] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 18:05:34] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 18:05:34] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 18:05:34] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 18:05:34] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 18:05:34] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 18:05:34] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 18:05:34] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 18:05:34] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 18:05:34] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:/pythonProject1/TestFile/final_test_bubble.py', 'content': '# -*- coding: utf-8 -*-\ndef bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n    return arr\n\nif __name__ == "__main__":\n    test = [64, 34, 25, 12, 22, 11, 90]\n    print(bubble_sort(test))\n'}
+[2026-05-31 18:05:34] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\final_test_bubble.py', 'bytes_written': 318, 'error': None}...
+[2026-05-31 18:05:34] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:/pythonProject1/TestFile/final_test_bubble.py'}
+[2026-05-31 18:05:34] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': '# -*- coding: utf-8 -*-\ndef bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n          ...
+[2026-05-31 18:05:34] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:/pythonProject1/zutils.py'}
+[2026-05-31 18:05:34] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'from collections import Counter\nimport json\nimport yaml\nimport os\n\ndef gettopn(texts, n):\n    all_tokens = \' \'.join(texts).split()\n    counters = Counter(all_tok...
+[2026-05-31 20:14:27] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:14:28] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:14:28] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:14:28] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:14:28] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:14:28] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:14:28] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:14:28] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:14:28] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:15:08] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1\TestFile路径下写一个冒泡排序的Py文件，命名为upcodingtest1.py...
+[2026-05-31 20:15:08] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 20:15:08] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=8276
+[2026-05-31 20:15:32] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=958, duration=24382ms
+[2026-05-31 20:15:32] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 20:19:13] [INFO] [Upcoding] 用户输入: 向我描述文件内容。文件路径:D:\pythonProject1\TestFile\readfile.txt...
+[2026-05-31 20:19:13] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 20:19:13] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=9205
+[2026-05-31 20:19:17] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=111, duration=3596ms
+[2026-05-31 20:19:17] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 20:24:20] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:24:20] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:24:20] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:24:20] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:24:20] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:24:20] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:24:20] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:24:20] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:24:20] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:24:21] [INFO] [Upcoding] 工具调用 JSON 通过正则提取成功解析
+[2026-05-31 20:24:21] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 20:24:21] [INFO] [Upcoding] 工具调用 JSON 通过正则提取成功解析
+[2026-05-31 20:24:21] [INFO] [Upcoding] 工具调用解析成功: write_file
+[2026-05-31 20:24:21] [INFO] [Upcoding] 工具调用 JSON 通过反斜杠修复成功解析
+[2026-05-31 20:24:21] [INFO] [Upcoding] 工具调用解析成功: read_file
+[2026-05-31 20:24:44] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:24:44] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:24:44] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:24:44] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:24:44] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:24:48] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:24:48] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:24:48] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:24:48] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:27:24] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:27:24] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:27:24] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:27:24] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:27:24] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:27:41] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:27:41] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:27:41] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:27:41] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:27:41] [WARNING] [Upcoding] 检测到工具名 ['write_file'] 在响应中但无法解析。LLM 响应前 800 字符:
+好的，我将为您在 D:\pythonProject1\TestFile 路径下创建一个名为 bubble_sort.py 的 Python 文件，并包含一个冒泡排序的完整可运行代码。
+
+首先，我将创建这个文件并写入必要的代码。代码如下：
+
+```python
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+
+# 测试冒泡排序函数
+if __name__ == "__main__":
+    arr = [64, 34, 25, 12, 22, 11, 90]
+    bubble_sort(arr)
+    print("Sorted array is:", arr)
+```
+
+现在，我将执行写入文件的命令。write_file
+{"file_path": "D:\\pythonProject1\\TestFile\\bubble_sort.py", "content": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n\n# 测试冒泡排序函数\nif __name__ == \"__main__\":\n    arr = [64, 34
+[2026-05-31 20:27:44] [INFO] [Upcoding] <tool> 格式解析成功: read_file
+[2026-05-31 20:28:32] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:28:32] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:28:32] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:28:32] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:28:32] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:28:32] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:28:32] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:28:32] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:28:32] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:30:27] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:30:27] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:30:27] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:30:27] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:30:27] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:30:49] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:30:49] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:30:49] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:30:49] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:30:49] [WARNING] [Upcoding] 检测到工具名 ['write_file'] 在响应中但无法解析。LLM 响应前 800 字符:
+好的，我将为您在 D:\pythonProject1\TestFile 路径下创建一个名为 bubble_sort.py 的 Python 文件，并包含一个冒泡排序的完整可运行代码。
+
+首先，我将创建这个文件并写入必要的代码。代码如下：
+
+```python
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+
+# 测试代码
+if __name__ == "__main__":
+    arr = [64, 34, 25, 12, 22, 11, 90]
+    bubble_sort(arr)
+    print("Sorted array is:", arr)
+```
+
+现在，我将使用 `write_file` 工具将这段代码写入到 bubble_sort.py 文件中。write_file
+{"file_path": "D:\\pythonProject1\\TestFile\\bubble_sort.py", "content": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n\n# 测试代码\nif __name__ == \"__
+[2026-05-31 20:30:51] [INFO] [Upcoding] <tool> 格式解析成功: read_file
+[2026-05-31 20:31:48] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:31:48] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:31:48] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:31:48] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:31:48] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:31:48] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:31:48] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:31:48] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:31:48] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:31:48] [INFO] [Upcoding] 结构修复解析成功: ['file_path', 'content']
+[2026-05-31 20:34:05] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:34:05] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:34:05] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:34:05] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:34:05] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:34:05] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:34:05] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:34:05] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:34:05] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:34:05] [INFO] [Upcoding] 结构修复解析成功: ['file_path', 'content']
+[2026-05-31 20:34:05] [INFO] [Upcoding] GLM 格式检测: tool=write_file, params keys=['file_path', 'content']
+[2026-05-31 20:34:05] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\\\pythonProject1\\\\TestFile\\\\bubble_sort.py', 'content': 'def bubble_sort(arr):\\n    n = len(arr)\\n    for i in range(n):\\n        for j in range(0, n-i-1):\\n            if arr[j] > arr[j+1]:\\n                arr[j], arr[j+1] = arr[j+1], arr[j]\\n    return arr'}
+[2026-05-31 20:34:05] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\bubble_sort.py', 'bytes_written': 202, 'error': None}...
+[2026-05-31 20:34:52] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:34:52] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:34:52] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:34:52] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:34:52] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:35:12] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:35:12] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:35:12] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:35:12] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:35:12] [WARNING] [Upcoding] 检测到工具名 ['write_file'] 在响应中但无法解析。LLM 响应前 800 字符:
+好的，我将为您在 D:\pythonProject1\TestFile 路径下创建一个名为 bubble_sort.py 的 Python 文件，并包含一个冒泡排序的完整可运行代码。
+
+首先，我将创建这个文件并写入必要的代码。代码如下：
+
+```python
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+
+# 测试冒泡排序函数
+if __name__ == "__main__":
+    arr = [64, 34, 25, 12, 22, 11, 90]
+    bubble_sort(arr)
+    print("Sorted array is:", arr)
+```
+
+现在，我将执行写入文件的命令。write_file
+{"file_path": "D:\\pythonProject1\\TestFile\\bubble_sort.py", "content": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n\n# 测试冒泡排序函数\nif __name__ == \"__main__\":\n    arr = [64, 34
+[2026-05-31 20:35:16] [INFO] [Upcoding] <tool> 格式解析成功: read_file
+[2026-05-31 20:35:50] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:35:50] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:35:50] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:35:50] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:35:50] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:35:53] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:35:53] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:35:53] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:35:53] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:35:53] [INFO] [Upcoding] <tool> 格式解析成功: read_file
+[2026-05-31 20:35:53] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\zutils.py'}
+[2026-05-31 20:35:53] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'from collections import Counter\nimport json\nimport yaml\nimport os\n\ndef gettopn(texts, n):\n    all_tokens = \' \'.join(texts).split()\n    counters = Counter(all_tok...
+[2026-05-31 20:36:13] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:36:14] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:36:14] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:36:14] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:36:14] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:36:14] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:36:14] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:36:14] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:36:14] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:36:14] [INFO] [Upcoding] 结构修复解析成功: ['file_path', 'content']
+[2026-05-31 20:36:53] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:36:53] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:36:53] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:36:53] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:36:53] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:37:10] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:37:10] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:37:10] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:37:10] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:37:10] [INFO] [Upcoding] GLM 格式检测: tool=write_file, params keys=['file_path', 'content']
+[2026-05-31 20:37:14] [INFO] [Upcoding] <tool> 格式解析成功: read_file
+[2026-05-31 20:37:48] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:37:49] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:37:49] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:37:49] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:37:49] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:37:49] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:37:49] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:37:49] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:37:49] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:38:11] [INFO] [Upcoding] GLM 格式检测: tool=write_file, params keys=['file_path', 'content']
+[2026-05-31 20:38:11] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\final_verified_bubble.py', 'content': 'def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n\nif __name__ == \'__main__\':\n    arr = [64, 34, 25, 12, 22, 11, 90]\n    print("Original array is:", arr)\n    bubble_sort(arr)\n    print("Sorted array is:", arr)'}
+[2026-05-31 20:38:11] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\final_verified_bubble.py', 'bytes_written': 341, 'error': None}...
+[2026-05-31 20:38:14] [INFO] [Upcoding] <tool> 格式解析成功: read_file
+[2026-05-31 20:38:14] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\final_verified_bubble.py'}
+[2026-05-31 20:38:14] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = ...
+[2026-05-31 20:38:14] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\direct_test.txt', 'content': 'Hello from direct tool call!\nLine 2\nLine 3'}
+[2026-05-31 20:38:14] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\direct_test.txt', 'bytes_written': 42, 'error': None}...
+[2026-05-31 20:38:14] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\direct_test.txt'}
+[2026-05-31 20:38:14] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'Hello from direct tool call!\nLine 2\nLine 3', 'encoding': 'utf-8', 'lines': 3, 'total_size': 44, 'line_range': (1, 3), 'error': None}...
+[2026-05-31 20:38:14] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\zutils.py'}
+[2026-05-31 20:38:14] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'from collections import Counter\nimport json\nimport yaml\nimport os\n\ndef gettopn(texts, n):\n    all_tokens = \' \'.join(texts).split()\n    counters = Counter(all_tok...
+[2026-05-31 20:47:05] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:47:05] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:47:05] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:47:05] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:47:05] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:47:05] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:47:05] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:47:05] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:47:05] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:47:08] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 20:47:08] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 20:47:08] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 20:47:08] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 20:47:08] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 20:47:08] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 20:47:08] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 20:47:08] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 20:47:08] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 20:47:38] [INFO] [Upcoding] 用户输入: 请你在D:\pythonProject1\TestFile路径下写一个冒泡排序的Py文件，命名为upcodingtest1.py...
+[2026-05-31 20:47:38] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 20:47:38] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=9628
+[2026-05-31 20:48:04] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=958, duration=25780ms
+[2026-05-31 20:48:04] [INFO] [Upcoding] GLM 格式检测: tool=write_file, params keys=['file_path', 'content']
+[2026-05-31 20:48:04] [INFO] [Upcoding] 解析到 1 个工具调用
+[2026-05-31 20:48:04] [INFO] [Upcoding] 开始执行 1 个工具调用...
+[2026-05-31 20:48:04] [INFO] [Upcoding]   [1/1] 执行: write_file
+[2026-05-31 20:48:04] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\upcodingtest1.py', 'content': 'def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n    return arr\n\n# 测试代码\nif __name__ == \'__main__\':\n    test_array = [64, 34, 25, 12, 22, 11, 90]\n    sorted_array = bubble_sort(test_array)\n    print("Sorted array:", sorted_array)'}
+[2026-05-31 20:48:04] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\pythonProject1\\TestFile\\upcodingtest1.py', 'bytes_written': 361, 'error': None}...
+[2026-05-31 20:48:04] [INFO] [Upcoding]   [1/1] [OK] write_file 执行成功
+[2026-05-31 20:48:04] [INFO] [Upcoding] 工具执行完成，调用 LLM 生成最终响应...
+[2026-05-31 20:48:04] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=10522
+[2026-05-31 20:48:16] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=495, duration=11478ms
+[2026-05-31 20:49:36] [INFO] [Upcoding] 用户输入: 请告诉我路径D:\pythonProject1\TestFile\readfile.txt文件的内容...
+[2026-05-31 20:49:36] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 20:49:36] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=10083
+[2026-05-31 20:49:40] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=122, duration=4220ms
+[2026-05-31 20:49:40] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 20:50:09] [INFO] [Upcoding] 用户输入: 请读取D:\pythonProject1\TestFile\readfile.txt并告诉我文件的内容...
+[2026-05-31 20:50:09] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 20:50:09] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=10051
+[2026-05-31 20:50:11] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=69, duration=1883ms
+[2026-05-31 20:50:11] [INFO] [Upcoding] GLM 格式检测: tool=read_file, params keys=['file_path']
+[2026-05-31 20:50:11] [INFO] [Upcoding] 解析到 1 个工具调用
+[2026-05-31 20:50:11] [INFO] [Upcoding] 开始执行 1 个工具调用...
+[2026-05-31 20:50:11] [INFO] [Upcoding]   [1/1] 执行: read_file
+[2026-05-31 20:50:11] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\pythonProject1\\TestFile\\readfile.txt'}
+[2026-05-31 20:50:11] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': '这是一个用于测试\n的\n文件\n呀\n你好', 'encoding': 'utf-8', 'lines': 5, 'total_size': 50, 'line_range': (1, 5), 'error': None}...
+[2026-05-31 20:50:11] [INFO] [Upcoding]   [1/1] [OK] read_file 执行成功
+[2026-05-31 20:50:11] [INFO] [Upcoding] 工具执行完成，调用 LLM 生成最终响应...
+[2026-05-31 20:50:11] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=10798
+[2026-05-31 20:50:13] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=87, duration=2327ms
+[2026-05-31 23:04:39] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:04:39] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:04:39] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 23:04:39] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 23:04:39] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:04:39] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:04:39] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:04:39] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:04:39] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:05:13] [INFO] [Upcoding] 用户输入: 请在D:\upc\testfile下生成一个五子棋小游戏...
+[2026-05-31 23:05:13] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 23:05:13] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=8700
+[2026-05-31 23:06:25] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=4087, duration=72246ms
+[2026-05-31 23:06:25] [INFO] [Upcoding] GLM 格式检测: tool=write_file, params keys=['file_path', 'content']
+[2026-05-31 23:06:25] [INFO] [Upcoding] 解析到 1 个工具调用
+[2026-05-31 23:06:25] [INFO] [Upcoding] 开始执行 1 个工具调用...
+[2026-05-31 23:06:25] [INFO] [Upcoding]   [1/1] 执行: write_file
+[2026-05-31 23:06:25] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'file_path': 'D:\\upc\\testfile\\gomoku.py', 'content': 'class Gomoku:\n    def __init__(self, board_size=15):\n        self.board_size = board_size\n        self.board = [[\' \' for _ in range(board_size)] for _ in range(board_size)]\n        self.current_player = \'X\'\n\n    def print_board(self):\n        for row in self.board:\n            print(\' \'.join(row))\n        print()\n\n    def is_valid_move(self, x, y):\n        return 0 <= x < self.board_size and 0 <= y < self.board_size and self.board[x][y] == \' \'\n\n    def make_move(self, x, y):\n        if self.is_valid_move(x, y):\n            self.board[x][y] = self.current_player\n            self.current_player = \'O\' if self.current_player == \'X\' else \'X\'\n            return True\n        return False\n\n    def check_winner(self):\n        directions = [(0, 1), (1, 0), (1, 1), (1, -1)]\n        for i in range(self.board_size):\n            for j in range(self.board_size):\n                for dx, dy in directions:\n                    count = 1\n                    for k in range(1, 5):\n                        nx, ny = i + k * dx, j + k * dy\n                        if 0 <= nx < self.board_size and 0 <= ny < self.board_size and self.board[nx][ny] == self.current_player:\n                            count += 1\n                        else:\n                            break\n                    if count == 5:\n                        return self.current_player\n        return None\n\n    def play(self):\n        self.print_board()\n        while True:\n            x, y = map(int, input(f"Player {self.current_player}, enter your move (row col): ").split())\n            if self.make_move(x, y):\n                self.print_board()\n                winner = self.check_winner()\n                if winner:\n                    print(f"Player {winner} wins!")\n                    break\n            else:\n                print("Invalid move. Try again.")\n\n# 创建游戏实例并开始游戏\n\nif __name__ == \'__main__\':\n    game = Gomoku()\n    game.play()'}
+[2026-05-31 23:06:25] [INFO] [Upcoding] [FAIL] 工具结果: write_file | 成功=False | 结果: {'success': False, 'path': 'D:\\upc\\testfile\\gomoku.py', 'bytes_written': 0, 'error': "安全拦截: 安全拦截: 路径 'D:\\upc\\testfile\\gomoku.py' 不在允许访问的目录范围内 (允许: ['D:\\\\pythonProject1'])"}...
+[2026-05-31 23:06:25] [ERROR] [Upcoding]   [1/1] [FAIL] write_file 失败: 安全拦截: 安全拦截: 路径 'D:\upc\testfile\gomoku.py' 不在允许访问的目录范围内 (允许: ['D:\\pythonProject1'])
+[2026-05-31 23:06:25] [INFO] [Upcoding] 工具执行完成，调用 LLM 生成最终响应...
+[2026-05-31 23:06:25] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=12243
+[2026-05-31 23:06:58] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=2094, duration=32555ms
+[2026-05-31 23:09:14] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:09:14] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:09:14] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 23:09:14] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 23:09:14] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:09:14] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:09:14] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:09:14] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:09:14] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:09:45] [INFO] [Upcoding] 用户输入: 在D:\upc\testfile下生成一个五子棋小游戏...
+[2026-05-31 23:09:45] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 23:09:45] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=12231
+[2026-05-31 23:10:16] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=2135, duration=30546ms
+[2026-05-31 23:10:16] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 23:12:59] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:12:59] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:12:59] [INFO] [Upcoding]   - 项目根目录: D:\pythonProject1\upcoding
+[2026-05-31 23:12:59] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1']
+[2026-05-31 23:12:59] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:12:59] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:12:59] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:12:59] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:12:59] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:13:30] [INFO] [Upcoding] 用户输入: 在D:\upc\testfile下生成一个贪吃蛇小游戏、...
+[2026-05-31 23:13:30] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 23:13:30] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=13376
+[2026-05-31 23:14:10] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=1560, duration=40189ms
+[2026-05-31 23:14:10] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 23:14:49] [INFO] [Upcoding] 用户输入: 在D:\pythonProject1\TestFile下生成一个接雨水问题的代码、...
+[2026-05-31 23:14:49] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 23:14:49] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=13966
+[2026-05-31 23:15:09] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=956, duration=19941ms
+[2026-05-31 23:15:09] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 23:23:19] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:23:19] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:23:19] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:23:19] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1, D:\\upc']
+[2026-05-31 23:23:19] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:23:19] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:23:19] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:23:19] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:23:19] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:23:46] [INFO] [Upcoding] 用户输入: 请再D:\upc\testfile下生成一个接雨水代码...
+[2026-05-31 23:23:46] [INFO] [Upcoding] 调用 LLM...
+[2026-05-31 23:23:46] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=14772
+[2026-05-31 23:24:05] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=955, duration=19478ms
+[2026-05-31 23:24:05] [INFO] [Upcoding] 解析到 0 个工具调用
+[2026-05-31 23:32:49] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:32:49] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:32:49] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:32:49] [INFO] [Upcoding]   - 允许访问: ['D:\\pythonProject1', 'D:\\upc']
+[2026-05-31 23:32:49] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:32:49] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:32:49] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:32:49] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:32:49] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:33:31] [INFO] [Upcoding] 用户输入: 在路径D:\upc\upcoding_20260531下生成一个快排和冒泡排序代码...
+[2026-05-31 23:33:31] [INFO] [Upcoding] [FC轮次 1] 调用 LLM (function calling)...
+[2026-05-31 23:33:31] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16237
+[2026-05-31 23:33:57] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=1094, duration=26403ms
+[2026-05-31 23:33:57] [INFO] [Upcoding] [FC轮次 1] 无工具调用，任务完成
+[2026-05-31 23:35:08] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:35:08] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:35:08] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:35:08] [INFO] [Upcoding]   - 允许访问: ['D:\\upc']
+[2026-05-31 23:35:08] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:35:08] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:35:08] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:35:08] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:35:08] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:35:32] [INFO] [Upcoding] 用户输入: 在D:\upc\testfile下生成一个快排代码...
+[2026-05-31 23:35:32] [INFO] [Upcoding] [FC轮次 1] 调用 LLM (function calling)...
+[2026-05-31 23:35:32] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16358
+[2026-05-31 23:35:52] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=717, duration=19967ms
+[2026-05-31 23:35:52] [INFO] [Upcoding] [FC轮次 1] 无工具调用，任务完成
+[2026-05-31 23:43:35] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:43:35] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:43:35] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:43:35] [INFO] [Upcoding]   - 允许访问: ['D:\\upc']
+[2026-05-31 23:43:35] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:43:45] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:43:45] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:43:45] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:43:45] [INFO] [Upcoding]   - 允许访问: ['D:\\upc']
+[2026-05-31 23:43:45] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:43:45] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:43:45] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:43:45] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:43:45] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:43:45] [INFO] [Upcoding] 用户输入: 在D:\upc\testfile下生成一个快速排序的Python代码文件，保存为quick_sort.py...
+[2026-05-31 23:43:45] [INFO] [Upcoding] [FC轮次 1] 调用 LLM (function calling)...
+[2026-05-31 23:43:45] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16501
+[2026-05-31 23:44:03] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=789, duration=17704ms
+[2026-05-31 23:44:03] [WARNING] [Upcoding] 检测到 LLM 安全拒绝（第 1 轮），强制重试...
+[2026-05-31 23:44:03] [INFO] [Upcoding] [FC轮次 2] 继续调用 LLM...
+[2026-05-31 23:44:03] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16375
+[2026-05-31 23:44:14] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=0, duration=10720ms
+[2026-05-31 23:44:14] [INFO] [Upcoding] [FC轮次 2] 解析到 1 个函数调用
+[2026-05-31 23:44:14] [INFO] [Upcoding] 执行: write_file params=['content', 'file_path']
+[2026-05-31 23:44:14] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'content': 'def quick_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    middle = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quick_sort(left) + middle + quick_sort(right)\n\n# Example usage:\nif __name__ == "__main__":\n    array_to_sort = [64, 34, 25, 12, 22, 11, 90]\n    print("Original array:", array_to_sort)\n    sorted_array = quick_sort(array_to_sort)\n    print("Sorted array:", sorted_array)', 'file_path': 'D:\\upc\\testfile\\quick_sort.py'}
+[2026-05-31 23:44:14] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\upc\\testfile\\quick_sort.py', 'bytes_written': 500, 'error': None}...
+[2026-05-31 23:44:14] [INFO] [Upcoding] [OK] write_file
+[2026-05-31 23:44:14] [INFO] [Upcoding] [FC轮次 3] 继续调用 LLM...
+[2026-05-31 23:44:14] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16329
+[2026-05-31 23:44:18] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=80, duration=4221ms
+[2026-05-31 23:44:18] [INFO] [Upcoding] [FC轮次 3] 无工具调用，任务完成
+[2026-05-31 23:44:33] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:44:33] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:44:33] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:44:33] [INFO] [Upcoding]   - 允许访问: ['D:\\upc']
+[2026-05-31 23:44:33] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:44:33] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:44:33] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:44:33] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:44:33] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:44:34] [INFO] [Upcoding] 用户输入: 读取D:\upc\testfile\quick_sort.py文件内容，并分析代码质量...
+[2026-05-31 23:44:34] [INFO] [Upcoding] [FC轮次 1] 调用 LLM (function calling)...
+[2026-05-31 23:44:34] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=15657
+[2026-05-31 23:44:38] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=0, duration=4659ms
+[2026-05-31 23:44:38] [INFO] [Upcoding] [FC轮次 1] 解析到 1 个函数调用
+[2026-05-31 23:44:38] [INFO] [Upcoding] 执行: read_file params=['file_path']
+[2026-05-31 23:44:38] [INFO] [Upcoding] [TOOL] 工具调用: read_file | 参数: {'file_path': 'D:\\upc\\testfile\\quick_sort.py'}
+[2026-05-31 23:44:38] [INFO] [Upcoding] [OK] 工具结果: read_file | 成功=True | 结果: {'success': True, 'content': 'def quick_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    middle = [x for x in arr if...
+[2026-05-31 23:44:38] [INFO] [Upcoding] [OK] read_file
+[2026-05-31 23:44:38] [INFO] [Upcoding] [FC轮次 2] 继续调用 LLM...
+[2026-05-31 23:44:38] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=15803
+[2026-05-31 23:44:55] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=824, duration=16833ms
+[2026-05-31 23:44:55] [INFO] [Upcoding] [FC轮次 2] 无工具调用，任务完成
+[2026-05-31 23:49:00] [INFO] [Upcoding] 会话初始化: Upcoding v0.1.0
+[2026-05-31 23:49:00] [INFO] [Upcoding] 会话组件初始化完成
+[2026-05-31 23:49:00] [INFO] [Upcoding]   - 项目根目录: D:\upc\upcoding_20260531
+[2026-05-31 23:49:00] [INFO] [Upcoding]   - 允许访问: ['D:\\upc']
+[2026-05-31 23:49:00] [INFO] [Upcoding]   - 对话持久化: True
+[2026-05-31 23:49:00] [INFO] [Upcoding] Agent 初始化完成
+[2026-05-31 23:49:00] [INFO] [Upcoding]   - LLM 后端: openai_compatible
+[2026-05-31 23:49:00] [INFO] [Upcoding]   - 模型: glm-4-flash
+[2026-05-31 23:49:00] [INFO] [Upcoding]   - 可用工具: 22 个
+[2026-05-31 23:49:25] [INFO] [Upcoding] 用户输入: 请在D:\upc\testfile下生成一个冒泡排序文件...
+[2026-05-31 23:49:25] [INFO] [Upcoding] [FC轮次 1] 调用 LLM (function calling)...
+[2026-05-31 23:49:25] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16482
+[2026-05-31 23:49:41] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=0, duration=16136ms
+[2026-05-31 23:49:41] [INFO] [Upcoding] [FC轮次 1] 解析到 1 个函数调用
+[2026-05-31 23:49:41] [INFO] [Upcoding] 执行: write_file params=['content', 'file_path']
+[2026-05-31 23:49:41] [INFO] [Upcoding] [TOOL] 工具调用: write_file | 参数: {'content': 'def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(0, n-i-1):\n            if arr[j] > arr[j+1]:\n                arr[j], arr[j+1] = arr[j+1], arr[j]\n    return arr\n\n# Example usage:\nif __name__ == "__main__":\n    array_to_sort = [64, 34, 25, 12, 22, 11, 90]\n    print("Original array:", array_to_sort)\n    sorted_array = bubble_sort(array_to_sort)\n    print("Sorted array:", sorted_array)', 'file_path': 'D:\\upc\\testfile\\bubble_sort.py'}
+[2026-05-31 23:49:41] [INFO] [Upcoding] [OK] 工具结果: write_file | 成功=True | 结果: {'success': True, 'path': 'D:\\upc\\testfile\\bubble_sort.py', 'bytes_written': 421, 'error': None}...
+[2026-05-31 23:49:41] [INFO] [Upcoding] [OK] write_file
+[2026-05-31 23:49:41] [INFO] [Upcoding] [FC轮次 2] 继续调用 LLM...
+[2026-05-31 23:49:41] [INFO] [Upcoding] [LLM] 请求: model=glm-4-flash, prompt_length=16117
+[2026-05-31 23:49:46] [INFO] [Upcoding] [LLM] 响应: model=glm-4-flash, response_length=81, duration=5087ms
+[2026-05-31 23:49:46] [INFO] [Upcoding] [FC轮次 2] 无工具调用，任务完成
