@@ -94,6 +94,32 @@ class ToolConfig:
 
 
 @dataclass
+class GitConfig:
+    """Git 版本管理配置：所有 Git 相关参数均可在此统一修改"""
+
+    # Git 用户名（用于 git config user.name）
+    user_name: str = "Upcoding Agent"
+
+    # Git 邮箱（用于 git config user.email）
+    user_email: str = "agent@upcoding.local"
+
+    # Git 密码/Token（用于远程仓库认证，不硬编码在命令中）
+    password: str = ""
+
+    # 远程仓库名称（默认 origin）
+    remote_name: str = "origin"
+
+    # 远程仓库地址（如 https://github.com/user/repo.git）
+    remote_url: str = ""
+
+    # 默认分支名（用于 git init -b）
+    default_branch: str = "main"
+
+    # 是否允许 push 操作（严格模式，默认禁止）
+    allow_push: bool = False
+
+
+@dataclass
 class MemoryConfig:
     """记忆/上下文配置"""
 
@@ -143,6 +169,9 @@ class AgentConfig:
 
     # 记忆配置
     memory: MemoryConfig = field(default_factory=MemoryConfig)
+
+    # Git 版本管理配置
+    git: GitConfig = field(default_factory=GitConfig)
 
     # 自定义键值对（扩展用）
     extra: Dict[str, Any] = field(default_factory=dict)
@@ -237,9 +266,14 @@ class ConfigManager:
                 if hasattr(config.memory, k):
                     setattr(config.memory, k, v)
 
+        if "git" in data:
+            for k, v in data["git"].items():
+                if hasattr(config.git, k):
+                    setattr(config.git, k, v)
+
         # 顶层字段
         for k, v in data.items():
-            if k not in ("llm", "security", "tools", "memory", "extra"):
+            if k not in ("llm", "security", "tools", "memory", "git", "extra"):
                 if hasattr(config, k):
                     setattr(config, k, v)
 

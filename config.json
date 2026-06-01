@@ -31,5 +31,14 @@
     "memory_dir": "./memory_store",
     "max_context_turns": 50,
     "persist_history": true
+  },
+  "git": {
+    "user_name": "Upcoding Agent",
+    "user_email": "1693838848@qq.com",
+    "password": "zouhaoxin123",
+    "remote_name": "origin",
+    "remote_url": "https://github.com/zhxltwd/upcoding.git",
+    "default_branch": "main",
+    "allow_push": false
   }
 }

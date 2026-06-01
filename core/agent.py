@@ -19,6 +19,7 @@ from tools.file_tool import FileTool
 from tools.shell_tool import ShellTool
 from tools.code_executor import CodeExecutor, CodeRunner
 from tools.package_manager import PackageManager
+from tools.git_tool import GitTool
 from utils.logger import AgentLogger
 from utils.security import SecurityChecker
 
@@ -53,6 +54,13 @@ class ToolRegistry:
         )
         self.code_runner = CodeRunner(self.code_executor)
 
+        # 初始化 Git 工具
+        self.git_tool = GitTool(
+            self.security,
+            logger=session.logger,
+            git_config=session.config.git,
+        )
+
         # 注册工具映射
         self._tools: Dict[str, Callable] = {
             # 文件操作
@@ -85,6 +93,18 @@ class ToolRegistry:
             # 记忆操作
             "get_memory": self._tool_get_memory,
             "set_memory": self._tool_set_memory,
+
+            # Git 版本管理
+            "git_init": self.git_tool.init,
+            "git_config_user": self.git_tool.config_user,
+            "git_status": self.git_tool.status,
+            "git_add": self.git_tool.add,
+            "git_commit": self.git_tool.commit,
+            "git_log": self.git_tool.log,
+            "git_diff": self.git_tool.diff,
+            "git_branch": self.git_tool.branch,
+            "git_remote_add": self.git_tool.remote_add,
+            "git_remote_show": self.git_tool.remote_show,
 
             # Agent 自省
             "get_stats": self._tool_get_stats,
@@ -250,6 +270,89 @@ class ToolRegistry:
                     "value": {"type": "any", "required": True, "description": "记忆值"},
                 },
                 "example": {"key": "project_style", "value": "PEP8"},
+            },
+            # ========== Git 版本管理工具 ==========
+            "git_init": {
+                "description": "在当前项目目录初始化 Git 仓库（git init）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "branch": {"type": "string", "required": False, "description": "默认分支名（默认 main）"},
+                },
+                "example": {"dir_path": ".", "branch": "main"},
+            },
+            "git_config_user": {
+                "description": "配置 Git 用户名和邮箱（git config user.name / user.email）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "user_name": {"type": "string", "required": False, "description": "用户名（默认从 config.json 读取）"},
+                    "user_email": {"type": "string", "required": False, "description": "邮箱（默认从 config.json 读取）"},
+                },
+                "example": {"dir_path": ".", "user_name": "My Name", "user_email": "my@email.com"},
+            },
+            "git_status": {
+                "description": "查看 Git 仓库状态（git status），返回分支、暂存区、工作区信息",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                },
+                "example": {"dir_path": "."},
+            },
+            "git_add": {
+                "description": "将文件添加到 Git 暂存区（git add）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "paths": {"type": "list", "required": False, "description": "要添加的文件路径列表（默认 ['.'] 全部）"},
+                },
+                "example": {"dir_path": ".", "paths": ["main.py", "config.json"]},
+            },
+            "git_commit": {
+                "description": "提交 Git 暂存区变更（git commit）。注意：不会执行 git push，如需推送请手动操作",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "message": {"type": "string", "required": True, "description": "提交信息"},
+                    "allow_empty": {"type": "bool", "required": False, "description": "是否允许空提交（默认 false）"},
+                },
+                "example": {"dir_path": ".", "message": "feat: add new feature"},
+            },
+            "git_log": {
+                "description": "查看 Git 提交日志（git log）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "count": {"type": "int", "required": False, "description": "显示最近 N 条（默认 10）"},
+                },
+                "example": {"dir_path": ".", "count": 5},
+            },
+            "git_diff": {
+                "description": "查看 Git 工作区差异（git diff）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "staged": {"type": "bool", "required": False, "description": "true=暂存区差异, false=工作区差异"},
+                },
+                "example": {"dir_path": ".", "staged": False},
+            },
+            "git_branch": {
+                "description": "Git 分支管理（git branch）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "action": {"type": "string", "required": False, "description": "操作: list(列出), current(当前), create(创建), switch(切换)"},
+                    "branch_name": {"type": "string", "required": False, "description": "分支名（create/switch 时必填）"},
+                },
+                "example": {"dir_path": ".", "action": "list"},
+            },
+            "git_remote_add": {
+                "description": "添加/更新 Git 远程仓库地址（git remote add/set-url）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                    "remote_name": {"type": "string", "required": False, "description": "远程仓库名（默认 origin）"},
+                    "remote_url": {"type": "string", "required": False, "description": "远程仓库地址（默认从 config.json 读取）"},
+                },
+                "example": {"dir_path": ".", "remote_name": "origin", "remote_url": "https://github.com/user/repo.git"},
+            },
+            "git_remote_show": {
+                "description": "查看 Git 远程仓库配置（git remote -v）",
+                "params": {
+                    "dir_path": {"type": "string", "required": True, "description": "项目目录路径"},
+                },
+                "example": {"dir_path": "."},
             },
         }
 
